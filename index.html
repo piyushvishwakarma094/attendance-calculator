@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Attendance Calculator</h1>
+            <form id="attendance-form">
+                <div class="input-group">
+                    <label for="total-lectures">Total Lectures</label>
+                    <input type="number" id="total-lectures" required>
+                </div>
+                <div class="input-group">
+                    <label for="total-absents">Total Absents</label>
+                    <input type="number" id="total-absents" required>
+                </div>
+                <div class="input-group">
+                    <label for="total-oaa">Total OAA (On Academic Activity) (Optional)</label>
+                    <input type="number" id="total-oaa">
+                </div>
+                <button type="submit" id="calculate-btn">Calculate</button>
+            </form>
+            <div id="result" class="result"></div>
+        </div>
+        <footer>
+            <p>Made by Piyush</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
